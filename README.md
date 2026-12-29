@@ -69,6 +69,6 @@ TypeScript major upgrades are temporarily ignored by Dependabot because Astro Ch
 and TypeScript ESLint currently support TypeScript 6, not 7. Compatible 6.x updates
 remain enabled. Remove the ignore rule once both tools support the next major.
 
-The temporary `svgo` → `css-what` override uses patched css-what 8.1.0 for
-selector parsing security fixes. Node 24 supports its ESM-only implementation.
-Remove the override once SVGO declares a patched version in its dependency ranges.
+The temporary SVGO overrides select patched versions of `css-what` and
+`css-select`. The latter brings in a patched `domutils`. Remove the overrides
+when SVGO's dependency ranges include the patched releases.
